@@ -1,0 +1,11 @@
+# fx-kit
+
+> <!-- gen-agents-md v1 managed: begin (regenerate with scripts/gen-agents-md.py) --> Generated 2026-12-09 from engineering-standards/estate.yml.
+
+- [AGENTS.md](AGENTS.md)
+- [CHANGELOG.md](CHANGELOG.md)
+- [lib.rs](src/lib.rs)
+- [audits.toml](supply-chain/audits.toml)
+- [ledger.rs](tests/ledger.rs)
+- [properties.proptest-regressions](tests/properties.proptest-regressions)
+- [properties.rs](tests/properties.rs)
